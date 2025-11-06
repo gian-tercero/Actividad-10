@@ -1,0 +1,12 @@
+.floating {
+    float: left;
+    width: 50%;
+}
+.container {
+    background-color: rgb(18, 209, 209);
+}
+.container::after {
+    content: "";
+    display: block;
+    clear: both;
+}

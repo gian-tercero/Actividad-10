@@ -1,0 +1,29 @@
+.container {
+    padding: 20px;
+    width: max-content;
+    display: flex;
+    border: 1px solid black;
+}
+
+.block1,
+.block2,
+.block3 {
+    height: 40px;
+    width: 120px;
+}
+
+.block1 {
+    background-color: rgb(196, 122, 53);
+    margin-right: 20px;
+    display: none;
+}
+
+.block2 {
+    background-color: rgb(83, 83, 154);
+    margin-right: 20px;
+    display: none;
+}
+
+.block3 {
+    background-color: rgb(51, 214, 214);
+}

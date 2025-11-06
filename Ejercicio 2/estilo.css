@@ -1,0 +1,14 @@
+p {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-right: 150;
+    margin-left: 80px;
+    background-color: rgb(173, 204, 15);
+
+    padding-top: 50px;
+    padding-right: 30px;
+    padding-bottom: 50px;
+    padding-left: 80px;
+
+    text-align: justify;
+}
